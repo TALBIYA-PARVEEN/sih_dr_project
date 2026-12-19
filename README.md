@@ -89,3 +89,5 @@ You can open the frontend in **either** of these simple ways:
 ### 3. 🏛️ District Admin Portal
 * Real-time district dashboard (Total Screened, Referral Rate %, Pending Doctor Reviews, Doctor Workload).
 * **Simulink Telemedicine Simulator**: Adjust annual patient targets (100,000+), rural PHCs count, and uplink bandwidth (2 Mbps) to simulate daily doctor hours saved and queuing throughput in real-time.
+* thank you
+* 
